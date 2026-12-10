@@ -6,7 +6,7 @@ Traducción al español latino neutro de **Chou Jikuu Yousai Macross** (超時�
 
 Traducido al español por **@Surematu88**.
 
-![Pantalla de título en PS2 real](capturas/titulo_ps2_real.png)
+![Pantalla de título](capturas/titulo_start.png)
 
 ## Qué incluye
 
@@ -19,8 +19,8 @@ Traducido al español por **@Surematu88**.
 
 | | |
 |---|---|
-| ![Tutorial](capturas/tutorial_piloto_automatico.png) | ![Pantalla de título](capturas/titulo_start.png) |
-| ![Pantalla de carga](capturas/pantalla_de_carga.png) | |
+| ![Tutorial](capturas/tutorial_piloto_automatico.png) | ![Diálogo](capturas/dialogo_destinos.png) |
+| ![Informe global](capturas/informe_global.png) | ![Pantalla de carga](capturas/pantalla_de_carga.png) |
 
 ## Qué se necesita
 
@@ -101,7 +101,7 @@ Spanish (neutral Latin American) translation of **Chou Jikuu Yousai Macross** (�
 
 Translated into Spanish by **@Surematu88**.
 
-![Title screen on a real PS2](capturas/titulo_ps2_real.png)
+![Title screen](capturas/titulo_start.png)
 
 ### What's included
 
@@ -114,8 +114,8 @@ Translated into Spanish by **@Surematu88**.
 
 | | |
 |---|---|
-| ![Tutorial](capturas/tutorial_piloto_automatico.png) | ![Title screen](capturas/titulo_start.png) |
-| ![Loading screen](capturas/pantalla_de_carga.png) | |
+| ![Tutorial](capturas/tutorial_piloto_automatico.png) | ![Dialogue](capturas/dialogo_destinos.png) |
+| ![Global report](capturas/informe_global.png) | ![Loading screen](capturas/pantalla_de_carga.png) |
 
 ### What you need
 
