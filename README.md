@@ -4,7 +4,7 @@
 
 Traducción al español latino neutro de **Chou Jikuu Yousai Macross** (超時空要塞マクロス), el juego de PlayStation 2 de 2003 basado en *La Fortaleza Superdimensional Macross*.
 
-Traducido al español por **@Surematu88**.
+Traducción de **Surematu88**, con apoyo de IA (Claude).
 
 ![Pantalla de título](capturas/titulo_start.png)
 
@@ -39,34 +39,32 @@ Si tu ISO no coincide con estos datos, el parche no se aplicará.
 
 ## Cómo aplicar el parche
 
-Descarga `Macross_PS2_Espanol_v50.xdelta` desde la sección **Releases** de este repositorio.
+Descarga `Macross_PS2_Espanol_v49.xdelta` desde la sección **Releases** de este repositorio.
 
 ### Windows (Delta Patcher)
 
 1. Abre [Delta Patcher](https://github.com/marco-calautti/DeltaPatcher).
 2. En **Original file** elige la ISO japonesa.
-3. En **XDelta patch** elige `Macross_PS2_Espanol_v50.xdelta`.
+3. En **XDelta patch** elige `Macross_PS2_Espanol_v49.xdelta`.
 4. Pulsa **Apply patch**.
 
 ### Linux, macOS o Windows (xdelta3)
 
 ```bash
-xdelta3 -d -s "Chou Jikuu Yousai Macross (Japan).iso" Macross_PS2_Espanol_v50.xdelta "Macross (Espanol).iso"
+xdelta3 -d -s "Chou Jikuu Yousai Macross (Japan).iso" Macross_PS2_Espanol_v49.xdelta "Macross (Espanol).iso"
 ```
 
-La ISO resultante pesa 1.502.758.912 bytes y su MD5 es `61dab02bb56fe134c468696bb0d9d3b2`.
+La ISO resultante pesa 1.502.758.912 bytes y su MD5 es `c351dda96d311b2413dd33d29c033ee0`.
 
 ## Trabajo realizado
 
-- Traducción del japonés al español asistida con IA (**Claude Opus 5.5**) y revisada a mano en partes, durante las pruebas en consola, para corregir errores e incongruencias.
+- Traducción del japonés al español, revisada durante las pruebas en consola para corregir errores e incongruencias.
 - Pantalla de título nueva: logo en español **La Fortaleza Superdimensional SDF-1 Macross**, fondo nuevo (video del título rehecho con una imagen propia) y menú del título en español (NUEVO JUEGO, CARGAR, JUGAR...).
 - Imágenes del juego con texto reeditadas al español (menús, pantallas de carga).
 - Se localizó y reactivó una función del juego que estaba desactivada para mostrar los diálogos de radio en vuelo como subtítulos; además se ajustó su posición y se mejoró la franja de fondo para una mejor visualización, sin chocar con la interfaz.
-- Ejecutable (ELF) modificado para insertar el texto y para el arreglo del disco interno.
+- Ejecutable (ELF) modificado para insertar el texto.
 
-## Arreglo para disco interno (HDD/SSD)
-
-Se omite la pantalla de revisión de memory card del inicio, que dejaba la pantalla en negro al cargar el juego desde el disco interno con Neutrino en PS2 real. Guardar y cargar funcionan normal (el juego pide la memory card al guardar entre etapas).
+**Disco interno y USB:** probado en PS2 real con Neutrino v1.9.0-beta3-19-g603b9ba, que permite arrancar correctamente tanto por disco interno como por USB ([referencia](https://github.com/ps2max32/neutrino/issues/142#issuecomment-7600422100)).
 
 ## Arte
 
@@ -84,7 +82,7 @@ Todas las imágenes están en la carpeta [arte](arte/).
 ## Estado
 
 - Probado en **PCSX2 2.8.2**.
-- Probado en **PS2 real** con **PSBBN v5** (disco interno, exFAT) y por **USB**, con **Neutrino v1.8.0-61-g7be8de2**.
+- Probado en **PS2 real** con **PSBBN v5** (disco interno, exFAT) y por **USB**, con **Neutrino v1.9.0-beta3-19-g603b9ba**.
 
 ## Créditos
 
@@ -99,7 +97,7 @@ Este es un proyecto de fans sin fines de lucro. No se distribuye ninguna ISO ni 
 
 Spanish (neutral Latin American) translation of **Chou Jikuu Yousai Macross** (超時空要塞マクロス), the 2003 PlayStation 2 game based on *The Super Dimension Fortress Macross*.
 
-Translated into Spanish by **@Surematu88**.
+Translation by **Surematu88**, with AI assistance (Claude).
 
 ![Title screen](capturas/titulo_start.png)
 
@@ -134,34 +132,32 @@ If your ISO doesn't match these values, the patch won't apply.
 
 ### How to apply the patch
 
-Download `Macross_PS2_Espanol_v50.xdelta` from the **Releases** section of this repository.
+Download `Macross_PS2_Espanol_v49.xdelta` from the **Releases** section of this repository.
 
 #### Windows (Delta Patcher)
 
 1. Open [Delta Patcher](https://github.com/marco-calautti/DeltaPatcher).
 2. Under **Original file**, select the Japanese ISO.
-3. Under **XDelta patch**, select `Macross_PS2_Espanol_v50.xdelta`.
+3. Under **XDelta patch**, select `Macross_PS2_Espanol_v49.xdelta`.
 4. Click **Apply patch**.
 
 #### Linux, macOS or Windows (xdelta3)
 
 ```bash
-xdelta3 -d -s "Chou Jikuu Yousai Macross (Japan).iso" Macross_PS2_Espanol_v50.xdelta "Macross (Espanol).iso"
+xdelta3 -d -s "Chou Jikuu Yousai Macross (Japan).iso" Macross_PS2_Espanol_v49.xdelta "Macross (Espanol).iso"
 ```
 
-The resulting ISO is 1,502,758,912 bytes and its MD5 is `61dab02bb56fe134c468696bb0d9d3b2`.
+The resulting ISO is 1,502,758,912 bytes and its MD5 is `c351dda96d311b2413dd33d29c033ee0`.
 
 ### Work done
 
-- Translation from Japanese to Spanish assisted by AI (**Claude Opus 5.5**), with parts reviewed by hand during console testing to fix errors and inconsistencies.
+- Translation from Japanese to Spanish, reviewed during console testing to fix errors and inconsistencies.
 - New title screen: Spanish logo **La Fortaleza Superdimensional SDF-1 Macross** (*The Super Dimension Fortress SDF-1 Macross*), a new background (the title video rebuilt from an original image) and the title menu in Spanish (NUEVO JUEGO, CARGAR, JUGAR...).
 - In-game images containing text re-edited into Spanish (menus, loading screens).
 - A disabled game feature was found and re-enabled to show the in-flight radio dialogue as subtitles; their position was also adjusted and the background strip improved for better readability, without clashing with the HUD.
-- Executable (ELF) modified to insert the text and for the internal drive fix.
+- Executable (ELF) modified to insert the text.
 
-### Internal drive fix (HDD/SSD)
-
-The memory card check screen at startup is skipped. On a real PS2, it left the screen black when loading the game from the internal drive with Neutrino. Saving and loading work normally (the game asks for the memory card when saving between stages).
+**Internal HDD and USB:** tested on real PS2 with Neutrino v1.9.0-beta3-19-g603b9ba, which boots correctly from both the internal HDD and USB ([reference](https://github.com/ps2max32/neutrino/issues/142#issuecomment-7600422100)).
 
 ### Artwork
 
@@ -179,7 +175,7 @@ All images are in the [arte](arte/) folder.
 ### Status
 
 - Tested on **PCSX2 2.8.2**.
-- Tested on a **real PS2** with **PSBBN v5** (internal drive, exFAT) and over **USB**, using **Neutrino v1.8.0-61-g7be8de2**.
+- Tested on a **real PS2** with **PSBBN v5** (internal drive, exFAT) and over **USB**, using **Neutrino v1.9.0-beta3-19-g603b9ba**.
 
 ### Credits
 
