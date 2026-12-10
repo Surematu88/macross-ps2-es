@@ -39,19 +39,19 @@ Si tu ISO no coincide con estos datos, el parche no se aplicará.
 
 ## Cómo aplicar el parche
 
-Descarga `Macross_PS2_Espanol_v49.xdelta` desde la sección **Releases** de este repositorio.
+Descarga `Macross_PS2_Espanol_v1.0.xdelta` desde la sección **Releases** de este repositorio.
 
 ### Windows (Delta Patcher)
 
 1. Abre [Delta Patcher](https://github.com/marco-calautti/DeltaPatcher).
 2. En **Original file** elige la ISO japonesa.
-3. En **XDelta patch** elige `Macross_PS2_Espanol_v49.xdelta`.
+3. En **XDelta patch** elige `Macross_PS2_Espanol_v1.0.xdelta`.
 4. Pulsa **Apply patch**.
 
 ### Linux, macOS o Windows (xdelta3)
 
 ```bash
-xdelta3 -d -s "Chou Jikuu Yousai Macross (Japan).iso" Macross_PS2_Espanol_v49.xdelta "Macross (Espanol).iso"
+xdelta3 -d -s "Chou Jikuu Yousai Macross (Japan).iso" Macross_PS2_Espanol_v1.0.xdelta "Macross (Espanol).iso"
 ```
 
 La ISO resultante pesa 1.502.758.912 bytes y su MD5 es `c351dda96d311b2413dd33d29c033ee0`.
@@ -132,19 +132,19 @@ If your ISO doesn't match these values, the patch won't apply.
 
 ### How to apply the patch
 
-Download `Macross_PS2_Espanol_v49.xdelta` from the **Releases** section of this repository.
+Download `Macross_PS2_Espanol_v1.0.xdelta` from the **Releases** section of this repository.
 
 #### Windows (Delta Patcher)
 
 1. Open [Delta Patcher](https://github.com/marco-calautti/DeltaPatcher).
 2. Under **Original file**, select the Japanese ISO.
-3. Under **XDelta patch**, select `Macross_PS2_Espanol_v49.xdelta`.
+3. Under **XDelta patch**, select `Macross_PS2_Espanol_v1.0.xdelta`.
 4. Click **Apply patch**.
 
 #### Linux, macOS or Windows (xdelta3)
 
 ```bash
-xdelta3 -d -s "Chou Jikuu Yousai Macross (Japan).iso" Macross_PS2_Espanol_v49.xdelta "Macross (Espanol).iso"
+xdelta3 -d -s "Chou Jikuu Yousai Macross (Japan).iso" Macross_PS2_Espanol_v1.0.xdelta "Macross (Espanol).iso"
 ```
 
 The resulting ISO is 1,502,758,912 bytes and its MD5 is `c351dda96d311b2413dd33d29c033ee0`.
