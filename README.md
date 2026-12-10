@@ -84,6 +84,8 @@ Todas las imágenes están en la carpeta [arte](arte/).
 - Probado en **PCSX2 2.8.2**.
 - Probado en **PS2 real** con **PSBBN v5** (disco interno, exFAT) y por **USB**, con **Neutrino v1.9.0-beta3-19-g603b9ba**.
 
+¿Quieres traducirlo a otro idioma? Mira las [herramientas y la guía](herramientas/FORMATO.md).
+
 ## Créditos
 
 - Traducción y pruebas: **@Surematu88**
@@ -176,6 +178,8 @@ All images are in the [arte](arte/) folder.
 
 - Tested on **PCSX2 2.8.2**.
 - Tested on a **real PS2** with **PSBBN v5** (internal drive, exFAT) and over **USB**, using **Neutrino v1.9.0-beta3-19-g603b9ba**.
+
+Want to translate it into another language? See the [tools and guide](herramientas/FORMATO.md).
 
 ### Credits
 
