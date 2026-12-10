@@ -1,0 +1,60 @@
+Chou Jikuu Yousai Macross (PS2) - Traducción al español
+=======================================================
+Traducido al español por @Surematu88
+
+Este parche convierte la ISO japonesa original en la versión en español.
+No incluye el juego: necesitas tu propia ISO japonesa.
+
+ISO ORIGINAL NECESARIA
+----------------------
+Nombre:  Chou Jikuu Yousai Macross (Japan).iso   (SLPM-654.05)
+Tamaño:  1.230.897.152 bytes
+CRC32:   F26325E2
+MD5:     026bd41c9f3b0d55346ad634251eed51
+SHA-1:   6b05ceb347cf16d687c3a247c7164dd9ce844227
+
+Si tu ISO no coincide con estos datos, el parche no se aplicará.
+
+ISO RESULTANTE
+--------------
+Tamaño:  1.502.758.912 bytes
+MD5:     61dab02bb56fe134c468696bb0d9d3b2
+
+CÓMO APLICAR EL PARCHE
+----------------------
+Windows (Delta Patcher):
+  1. Abre Delta Patcher.
+  2. "Original file": elige la ISO japonesa.
+  3. "XDelta patch": elige Macross_PS2_Espanol_v50.xdelta.
+  4. Pulsa "Apply patch". Antes, desmarca "Backup original file" si no quieres una copia.
+
+Linux / macOS / Windows (xdelta3 en terminal):
+  xdelta3 -d -s "Chou Jikuu Yousai Macross (Japan).iso" Macross_PS2_Espanol_v50.xdelta "Macross (Espanol).iso"
+
+TRABAJO REALIZADO
+-----------------
+- Traducción del japonés al español asistida con IA (Claude Opus 5.5) y
+  revisada a mano en partes, durante las pruebas en consola, para corregir
+  errores e incongruencias.
+- Pantalla de título nueva: logo en español "La Fortaleza Superdimensional
+  SDF-1 Macross", fondo nuevo (video del título rehecho con una imagen
+  propia) y menú del título en español (NUEVO JUEGO, CARGAR, JUGAR...).
+- Imágenes del juego con texto reeditadas al español (menús, pantallas de
+  carga).
+- Se localizó y reactivó una función del juego que estaba desactivada para
+  mostrar los diálogos de radio en vuelo como subtítulos; además se ajustó
+  su posición y se mejoró la franja de fondo para una mejor visualización,
+  sin chocar con la interfaz.
+- Ejecutable (ELF) modificado para insertar el texto y para el arreglo del
+  disco interno.
+
+ARREGLO PARA DISCO INTERNO (HDD/SSD)
+------------------------------------
+Se omite la pantalla de revisión de memory card del inicio, que dejaba
+la pantalla en negro al cargar el juego desde el disco interno con
+Neutrino en PS2 real. Guardar y cargar funcionan normal (el juego pide
+la memory card al guardar entre etapas).
+
+Probado en:
+  - PCSX2 2.8.2.
+  - PS2 real con PSBBN v5 (disco interno, exFAT) y por USB, con Neutrino v1.8.0-61-g7be8de2.
