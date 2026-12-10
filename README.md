@@ -72,9 +72,9 @@ Se omite la pantalla de revisión de memory card del inicio, que dejaba la panta
 
 Las imágenes se rediseñaron a partir de las originales del juego, manteniéndose fieles a ellas.
 
-<img src="arte/titulo/titulo_final_v8.png" width="320" alt="Pantalla de título">
 <img src="arte/pantallas_carga/LOAD_10.png" width="320" alt="Pantalla de carga">
 <img src="arte/pantallas_carga/LOAD_12.png" width="320" alt="Pantalla de carga">
+<img src="arte/pantallas_carga/LOAD_13.png" width="320" alt="Pantalla de carga">
 <img src="arte/pantallas_carga/LOAD_14.png" width="320" alt="Pantalla de carga">
 
 Todas las imágenes están en la carpeta [arte](arte/).
@@ -167,9 +167,9 @@ The memory card check screen at startup is skipped. On a real PS2, it left the s
 
 The images were redesigned from the game's originals, staying faithful to them.
 
-<img src="arte/titulo/titulo_final_v8.png" width="320" alt="Title screen">
 <img src="arte/pantallas_carga/LOAD_10.png" width="320" alt="Loading screen">
 <img src="arte/pantallas_carga/LOAD_12.png" width="320" alt="Loading screen">
+<img src="arte/pantallas_carga/LOAD_13.png" width="320" alt="Loading screen">
 <img src="arte/pantallas_carga/LOAD_14.png" width="320" alt="Loading screen">
 
 All images are in the [arte](arte/) folder.
