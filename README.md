@@ -19,7 +19,7 @@ Traducido al español por **@Surematu88**.
 
 | | |
 |---|---|
-| ![Tutorial](capturas/tutorial_piloto_automatico.png) | ![Sonido](capturas/sonido.png) |
+| ![Tutorial](capturas/tutorial_piloto_automatico.png) | ![Pantalla de título](capturas/titulo_start.png) |
 | ![Pantalla de carga](capturas/pantalla_de_carga.png) | |
 
 ## Qué se necesita
@@ -114,7 +114,7 @@ Translated into Spanish by **@Surematu88**.
 
 | | |
 |---|---|
-| ![Tutorial](capturas/tutorial_piloto_automatico.png) | ![Sound](capturas/sonido.png) |
+| ![Tutorial](capturas/tutorial_piloto_automatico.png) | ![Title screen](capturas/titulo_start.png) |
 | ![Loading screen](capturas/pantalla_de_carga.png) | |
 
 ### What you need
