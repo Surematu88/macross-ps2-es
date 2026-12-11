@@ -8,6 +8,8 @@ Traducción de **Surematu88**, con apoyo de IA (Claude).
 
 ![Pantalla de título](capturas/titulo_start.png)
 
+**Sobre este proyecto:** Hice esta traducción porque me encanta la saga Macross, y este juego salió únicamente en Japón. Desde Chile me tomé el tiempo de traducirlo para que la comunidad hispanohablante también pueda disfrutarlo. ¡Espero que les guste!
+
 ## Qué incluye
 
 - Diálogos de la historia, sesiones informativas y radio en vuelo (con subtítulos).
@@ -102,6 +104,8 @@ Spanish (neutral Latin American) translation of **Chou Jikuu Yousai Macross** (�
 Translation by **Surematu88**, with AI assistance (Claude).
 
 ![Title screen](capturas/titulo_start.png)
+
+**About this project:** I made this translation because I love the Macross saga, and this game was only released in Japan. From Chile, I took the time to translate it so the Spanish-speaking community can enjoy it too. I hope you like it!
 
 ### What's included
 
