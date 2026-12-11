@@ -19,6 +19,7 @@ Scripts para traducir *Chou Jikuu Yousai Macross* (SLPM-654.05) a cualquier idio
 | `iso_parche.py` | Escribe los archivos nuevos dentro de una copia de la ISO (y dentro de los `.CVM`). |
 | `comun.py` | Funciones compartidas (config, formato MRG, codificación). |
 | `graficos.py`, `tim2.py` | Extraen y reinsertan las imágenes TIM2 de los `.CMP` como PNG. |
+| `cargas.py` | Reinserta las 20 pantallas de carga (`LOAD_xx.CMP`) desde PNG, con paleta nueva de 256 colores. |
 
 Requisitos: Python 3.8 o más nuevo. `graficos.py` y `tim2.py` necesitan además Pillow (`pip install pillow`). Para el parche final: `xdelta3`.
 
@@ -40,6 +41,7 @@ Requisitos: Python 3.8 o más nuevo. `graficos.py` y `tim2.py` necesitan además
    ```
    Revisa los `AVISO ... no cabe`: esa línea no entra en su recuadro y hay que acortarla.
 5. **(Opcional) Imágenes**: `python3 traducir.py extraer <iso> trabajo --todo` copia todos los archivos de `JPN.CVM` y `BIN.CVM`. Con `graficos.py extraer` sacas las imágenes como PNG; las editas y con `graficos.py insertar` armas el `.CMP` nuevo. Si lo dejas en `trabajo/parcheado/JPN/` (o `BIN/`), el paso 4 lo mete en la ISO.
+   - **Pantallas de carga**: las 20 finales de la v1.0 están en `arte/pantallas_carga/` (1448×1086, 4:3) como base editable, por ejemplo para traducir "Cargando...". No hay versiones sin ese texto: hay que taparlo y escribir encima. Para reinsertarlas: `python3 cargas.py trabajo/original/BIN ../arte/pantallas_carga trabajo/parcheado/BIN`. El script escala cada PNG a 512×392, lo pone en las filas 28–419 de la textura de 512×512 y arma una paleta nueva de 256 colores (`graficos.py` no sirve aquí porque conserva la paleta original). Con las imágenes de la carpeta, los 20 `.CMP` salen idénticos byte a byte a los de la v1.0.
 6. **Prueba** la ISO en PCSX2 y en una PS2 real.
 7. **Crea el parche** para publicar sin distribuir el juego:
    ```bash
@@ -176,7 +178,7 @@ Se cambiaron 81 tramos, todos listados abajo. El resto del ejecutable está igua
 | `JPN/RSLT.MRG` | Diálogo de guardar, confirmación de nave (Prometheus), OK/CANCEL, sí/no y la carta NO DATA | `tim2.py` (no está comprimido) |
 | `JPN/TTL.CMP` | Logo y copyright transparentes (ahora van dentro del video de fondo), menú del título traducido | `graficos.py` |
 | `MOV/TTL01.SFD` | Fondo del título: imagen fija nueva con el logo en español, el copyright y el crédito de la traducción | Ver la sección del video |
-| `BIN/LOAD_10` a `LOAD_37.CMP` (20) | Pantallas de carga rediseñadas, con "Cargando..." (paleta nueva de 256 colores) | Imagen en las filas 28–419 de la textura de 512×512 |
+| `BIN/LOAD_10` a `LOAD_37.CMP` (20) | Pantallas de carga rediseñadas, con "Cargando..." (paleta nueva de 256 colores) | Imagen en las filas 28–419 de la textura de 512×512. Originales editables en `arte/pantallas_carga/`, reinsertar con `cargas.py` |
 
 `traducir.py construir` reproduce todo lo del ejecutable, la fuente y el texto. Comprobado: con la traducción al español y todos los parches activos, el ejecutable y `BOOTDAT.CMP` salen **idénticos byte a byte** a los de la v1.0, y la fuente también. Las imágenes y el video no se reproducen, porque son trabajo de edición de imagen.
 
@@ -200,6 +202,7 @@ Scripts to translate *Chou Jikuu Yousai Macross* (SLPM-654.05) into any Latin-al
 - `cricmp.py`: CRICMP 2.10 codec.
 - `iso_parche.py`: writes the new files into a copy of the ISO.
 - `graficos.py`, `tim2.py`: TIM2 ↔ PNG.
+- `cargas.py`: loading screens (`LOAD_xx.CMP`) from PNG, with a new 256-color palette.
 
 Requirements: Python 3.8+, Pillow for the image tools, `xdelta3` for the patch.
 
@@ -212,6 +215,7 @@ Requirements: Python 3.8+, Pillow for the image tools, `xdelta3` for the patch.
 3. Adapt `config.json`: accented letters (`fuente.mapa`), box sizes (`bootdat.cajas`), optional patches.
 4. Build it with `python3 traducir.py construir <iso> trabajo "Macross (translated).iso"`. Fix every `AVISO ... no cabe` (line too long).
 5. Optional images: use `extraer ... --todo`, then `graficos.py extraer` / `insertar`. Put the new `.CMP` files in `trabajo/parcheado/JPN/` or `BIN/` and they are included in step 4.
+   - **Loading screens**: the 20 final v1.0 screens are in `arte/pantallas_carga/` (1448×1086, 4:3) as an editable base, for example to translate "Cargando..." ("Loading..."). There are no versions without that text, so cover it and write over it. To reinsert: `python3 cargas.py trabajo/original/BIN ../arte/pantallas_carga trabajo/parcheado/BIN`. It scales each PNG to 512×392, places it in rows 28–419 of the 512×512 texture and builds a new 256-color palette (`graficos.py` keeps the original palette, so it is not suitable here). With the images in that folder the 20 `.CMP` files come out byte-identical to v1.0.
 6. Test on PCSX2 and real hardware.
 7. Create the patch: `xdelta3 -e -9 -S djw -B 1610612736 -s <original.iso> <translated.iso> patch.xdelta`
 
@@ -227,7 +231,7 @@ Requirements: Python 3.8+, Pillow for the image tools, `xdelta3` for the patch.
   - Boxes: 57×2 (briefings, tutorial), 55×2 (in-flight radio strip), 70×3 (story).
 - **Executable strings**: translated in place. Each must fit `bytes_max`. Never touch `3b7c98` ("MISSION"): changing it turns the briefing room black.
 - **Font**: `CRSDAT.MRG` at 0x3ECD8, 20×20 px, 4 bpp, 200 bytes per glyph. Single-byte character *c* uses glyph `0x12F7 + c`. Accented letters are drawn over unused ASCII symbols (`fuente.mapa`).
-- **Images**: TIM2 inside the `.CMP` files (table above). Loading screens are 512×512 8 bpp, with the visible image in rows 28–419.
+- **Images**: TIM2 inside the `.CMP` files (table above). Loading screens are 512×512 8 bpp, with the visible image in rows 28–419 (editable sources in `arte/pantallas_carga/`, reinsert with `cargas.py`).
 - **Title video** `MOV.CVM/TTL01.SFD`: Sofdec, MPEG-2 640×448, 29.97 fps, 900 frames, no audio.
 
 ### Changes made to the game (Spanish v1.0)

@@ -75,7 +75,7 @@ Las imágenes se rediseñaron a partir de las originales del juego, manteniéndo
 <img src="arte/pantallas_carga/LOAD_13.png" width="320" alt="Pantalla de carga">
 <img src="arte/pantallas_carga/LOAD_14.png" width="320" alt="Pantalla de carga">
 
-Todas las imágenes están en la carpeta [arte](arte/).
+Todas las imágenes están en la carpeta [arte](arte/). Las 20 pantallas de carga finales de la v1.0 están en [arte/pantallas_carga](arte/pantallas_carga/), en alta resolución (1448x1086). Sirven de base editable, por ejemplo para traducir "Cargando..." a otro idioma. Para volver a meterlas en el juego usa [herramientas/cargas.py](herramientas/cargas.py) (detalles en [FORMATO.md](herramientas/FORMATO.md)).
 
 **Portada 256x256 para PSBBN/OPL:** [arte/portada/SLPM_654.05.png](arte/portada/SLPM_654.05.png). En el instalador de PSBBN Definitive Project, cópiala a `icons/art/SLPM_654.05.png` dentro de la carpeta del proyecto antes de instalar o sincronizar los juegos; el instalador la usa como portada del juego en PSBBN y no descarga otra.
 
@@ -170,7 +170,7 @@ The images were redesigned from the game's originals, staying faithful to them.
 <img src="arte/pantallas_carga/LOAD_13.png" width="320" alt="Loading screen">
 <img src="arte/pantallas_carga/LOAD_14.png" width="320" alt="Loading screen">
 
-All images are in the [arte](arte/) folder.
+All images are in the [arte](arte/) folder. The 20 final v1.0 loading screens are in [arte/pantallas_carga](arte/pantallas_carga/) in high resolution (1448x1086). Use them as an editable base, for example to translate "Cargando..." ("Loading...") into another language. To put them back into the game use [herramientas/cargas.py](herramientas/cargas.py) (details in [FORMATO.md](herramientas/FORMATO.md)).
 
 **256x256 cover for PSBBN/OPL:** [arte/portada/SLPM_654.05.png](arte/portada/SLPM_654.05.png). With the PSBBN Definitive Project installer, copy it to `icons/art/SLPM_654.05.png` inside the project folder before installing or syncing games; the installer uses it as the game's cover in PSBBN and does not download another one.
 
