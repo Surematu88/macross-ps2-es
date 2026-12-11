@@ -17,8 +17,8 @@ Si tu ISO no coincide con estos datos, el parche no se aplicará.
 
 ISO RESULTANTE
 --------------
-Tamaño:  1.502.758.912 bytes
-MD5:     a71e8be6c70f437b2c78607d4d9eeedc
+Tamaño:  1.502.941.184 bytes
+MD5:     4e02550d7e52d86debc6031e27d2c4bf
 
 CÓMO APLICAR EL PARCHE
 ----------------------
@@ -38,6 +38,8 @@ NOVEDADES DE LA v2
 - Rótulo del modo Fighter con la misma letra que Gerwalk y Battroid.
 - Pantalla de partida: "○×: Detalles" traducido.
 - Corregidos textos que se cortaban en el borde de la pantalla.
+- Pantalla de carga que faltaba (LOAD_40) rehecha con el logo en español: ahora son 21.
+- Correcciones menores de traducción.
 
 TRABAJO REALIZADO
 -----------------

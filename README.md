@@ -16,6 +16,8 @@ Traducción de **Surematu88**, con apoyo de IA (Claude).
 - Rótulo del modo Fighter con la misma letra que Gerwalk y Battroid.
 - Pantalla de partida: "○×: Detalles" traducido.
 - Corregidos textos que se cortaban en el borde de la pantalla.
+- Pantalla de carga que faltaba (LOAD_40) rehecha con el logo en español: ahora son 21.
+- Correcciones menores de traducción.
 
 ## Qué incluye
 
@@ -24,7 +26,7 @@ Traducción de **Surematu88**, con apoyo de IA (Claude).
 - HUD en vuelo: PILOTO AUTOMATICO, TOMA EL CONTROL, VUELVE AL AREA, MISIL, MISION.
 - Pantalla de resultados: RESULTADOS, RANGO, TIEMPO, DERRIBOS, PRECISION, DAÑO, PUNTAJE TOTAL.
 - Avisos de la memory card y pantallas de guardado.
-- Pantalla de título y 20 pantallas de carga rediseñadas.
+- Pantalla de título y 21 pantallas de carga rediseñadas.
 
 | | |
 |---|---|
@@ -63,7 +65,7 @@ Descarga `Macross_PS2_Espanol_v2.xdelta` desde la sección **Releases** de este 
 xdelta3 -d -s "Chou Jikuu Yousai Macross (Japan).iso" Macross_PS2_Espanol_v2.xdelta "Macross (Espanol).iso"
 ```
 
-La ISO resultante pesa 1.502.758.912 bytes y su MD5 es `a71e8be6c70f437b2c78607d4d9eeedc`.
+La ISO resultante pesa 1.502.941.184 bytes y su MD5 es `4e02550d7e52d86debc6031e27d2c4bf`.
 
 ## Trabajo realizado
 
@@ -84,7 +86,7 @@ Las imágenes se rediseñaron a partir de las originales del juego, manteniéndo
 <img src="arte/pantallas_carga/LOAD_13.png" width="320" alt="Pantalla de carga">
 <img src="arte/pantallas_carga/LOAD_14.png" width="320" alt="Pantalla de carga">
 
-Todas las imágenes están en la carpeta [arte](arte/). Las 20 pantallas de carga finales están en [arte/pantallas_carga](arte/pantallas_carga/), en alta resolución (1448x1086). Sirven de base editable, por ejemplo para traducir "Cargando..." a otro idioma. Para volver a meterlas en el juego usa [herramientas/cargas.py](herramientas/cargas.py) (detalles en [FORMATO.md](herramientas/FORMATO.md)).
+Todas las imágenes están en la carpeta [arte](arte/). Las 21 pantallas de carga finales están en [arte/pantallas_carga](arte/pantallas_carga/), en alta resolución (alrededor de 1448x1086). Sirven de base editable, por ejemplo para traducir "Cargando..." a otro idioma. Para volver a meterlas en el juego usa [herramientas/cargas.py](herramientas/cargas.py) (detalles en [FORMATO.md](herramientas/FORMATO.md)).
 
 **Portada 256x256 para PSBBN/OPL:** [arte/portada/SLPM_654.05.png](arte/portada/SLPM_654.05.png). En el instalador de PSBBN Definitive Project, cópiala a `icons/art/SLPM_654.05.png` dentro de la carpeta del proyecto antes de instalar o sincronizar los juegos; el instalador la usa como portada del juego en PSBBN y no descarga otra.
 
