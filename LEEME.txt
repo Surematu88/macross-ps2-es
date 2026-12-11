@@ -18,18 +18,26 @@ Si tu ISO no coincide con estos datos, el parche no se aplicará.
 ISO RESULTANTE
 --------------
 Tamaño:  1.502.758.912 bytes
-MD5:     c351dda96d311b2413dd33d29c033ee0
+MD5:     a71e8be6c70f437b2c78607d4d9eeedc
 
 CÓMO APLICAR EL PARCHE
 ----------------------
 Windows (Delta Patcher):
   1. Abre Delta Patcher.
   2. "Original file": elige la ISO japonesa.
-  3. "XDelta patch": elige Macross_PS2_Espanol_v1.0.xdelta.
+  3. "XDelta patch": elige Macross_PS2_Espanol_v2.xdelta.
   4. Pulsa "Apply patch". Antes, desmarca "Backup original file" si no quieres una copia.
 
 Linux / macOS / Windows (xdelta3 en terminal):
-  xdelta3 -d -s "Chou Jikuu Yousai Macross (Japan).iso" Macross_PS2_Espanol_v1.0.xdelta "Macross (Espanol).iso"
+  xdelta3 -d -s "Chou Jikuu Yousai Macross (Japan).iso" Macross_PS2_Espanol_v2.xdelta "Macross (Espanol).iso"
+
+NOVEDADES DE LA v2
+------------------
+- Esquemas de controles (Tipo A, B y C, en modo Fighter, Gerwalk y
+  Battroid) traducidos al español.
+- Rótulo del modo Fighter con la misma letra que Gerwalk y Battroid.
+- Pantalla de partida: "○×: Detalles" traducido.
+- Corregidos textos que se cortaban en el borde de la pantalla.
 
 TRABAJO REALIZADO
 -----------------
