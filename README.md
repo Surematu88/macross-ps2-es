@@ -1,4 +1,4 @@
-# Chou Jikuu Yousai Macross (PS2) — Traducción al español
+# Chou Jikuu Yousai Macross (PS2) — (SLPM-654.05)  Traducción al español
 
 🇬🇧 [English version](https://github.com/Surematu88/macross-ps2-en)
 
