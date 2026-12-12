@@ -10,6 +10,12 @@ Traducción de **Surematu88**, con apoyo de IA (Claude).
 
 **Sobre este proyecto:** Hice esta traducción porque me encanta la saga Macross, y este juego salió únicamente en Japón. Desde Chile me tomé el tiempo de traducirlo para que la comunidad hispanohablante también pueda disfrutarlo. ¡Espero que les guste!
 
+## Novedades de la v3
+
+- Descripciones de las naves en la pantalla SELECT FIGHTER (Batalla libre) traducidas al español y ajustadas para que no se corten en pantalla. El título de esa pantalla ahora dice ELIGE TU CAZA. Las naves se desbloquean a medida que avanzas en el juego.
+- Corregidas la p y la q de la letra del texto, que se veían con la cola cortada (por ejemplo, en la pantalla de la memory card).
+- Se mejoró la compresión de las pantallas de carga, porque en consola real había cierta lentitud en las transiciones.
+
 ## Novedades de la v2
 
 - Esquemas de controles (Tipo A, B y C, en modo Fighter, Gerwalk y Battroid) traducidos al español.
@@ -50,22 +56,22 @@ Si tu ISO no coincide con estos datos, el parche no se aplicará.
 
 ## Cómo aplicar el parche
 
-Descarga `Macross_PS2_Espanol_v2.xdelta` desde la sección **Releases** de este repositorio.
+Descarga `Macross_PS2_Espanol_v3.xdelta` desde la sección **Releases** de este repositorio.
 
 ### Windows (Delta Patcher)
 
 1. Abre [Delta Patcher](https://github.com/marco-calautti/DeltaPatcher).
 2. En **Original file** elige la ISO japonesa.
-3. En **XDelta patch** elige `Macross_PS2_Espanol_v2.xdelta`.
+3. En **XDelta patch** elige `Macross_PS2_Espanol_v3.xdelta`.
 4. Pulsa **Apply patch**.
 
 ### Linux, macOS o Windows (xdelta3)
 
 ```bash
-xdelta3 -d -s "Chou Jikuu Yousai Macross (Japan).iso" Macross_PS2_Espanol_v2.xdelta "Macross (Espanol).iso"
+xdelta3 -d -s "Chou Jikuu Yousai Macross (Japan).iso" Macross_PS2_Espanol_v3.xdelta "Macross (Espanol).iso"
 ```
 
-La ISO resultante pesa 1.502.941.184 bytes y su MD5 es `4e02550d7e52d86debc6031e27d2c4bf`.
+La ISO resultante pesa 1.260.845.056 bytes y su MD5 es `3f0a73f95b96fa67e0eececd9f5b12c2`.
 
 ## Trabajo realizado
 
@@ -75,7 +81,7 @@ La ISO resultante pesa 1.502.941.184 bytes y su MD5 es `4e02550d7e52d86debc6031e
 - Se localizó y reactivó una función del juego que estaba desactivada para mostrar los diálogos de radio en vuelo como subtítulos; además se ajustó su posición y se mejoró la franja de fondo para una mejor visualización, sin chocar con la interfaz.
 - Ejecutable (ELF) modificado para insertar el texto.
 
-**Disco interno y USB:** probado en PS2 real con Neutrino v1.9.0-beta3-19-g603b9ba, que permite arrancar correctamente tanto por disco interno como por USB ([referencia](https://github.com/ps2max32/neutrino/issues/142#issuecomment-7600422100)).
+**Disco interno y USB:** por disco interno funciona con Neutrino de la rama **master** (v1.9.0-beta3-19-g603b9ba o posterior); por USB también funciona con las versiones estables desde la 1.8 ([referencia](https://github.com/ps2max32/neutrino/issues/142#issuecomment-7600422100)).
 
 ## Arte
 
@@ -93,7 +99,7 @@ Todas las imágenes están en la carpeta [arte](arte/). Las 21 pantallas de carg
 ## Estado
 
 - Probado en **PCSX2 2.8.2**.
-- Probado en **PS2 real** con **PSBBN v5** (disco interno, exFAT) y por **USB**, con **Neutrino v1.9.0-beta3-19-g603b9ba**.
+- Probado en **PS2 real** con **PSBBN v5** (disco interno, exFAT) y por **USB**, con **Neutrino de la rama master**.
 
 ¿Quieres traducirlo a otro idioma? Mira las [herramientas y la guía](herramientas/FORMATO.md).
 
