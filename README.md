@@ -13,7 +13,7 @@ Traducción de **Surematu88**, con apoyo de IA (Claude).
 ## Novedades de la v3
 
 - Descripciones de las naves en la pantalla SELECT FIGHTER (Batalla libre) traducidas al español.
-- Pantallas de carga comprimidas para mejorar los tiempos de carga en PS2 real con Neutrino: ahora las 21 pesan menos que las originales y las cargas en consola son tan rápidas como en el emulador.
+- Se mejoró la compresión de las pantallas de carga, porque en consola real había cierta lentitud en las transiciones.
 
 ## Novedades de la v2
 
@@ -80,7 +80,7 @@ La ISO resultante pesa 1.260.845.056 bytes y su MD5 es `ef6cdf23d8daed033099dd40
 - Se localizó y reactivó una función del juego que estaba desactivada para mostrar los diálogos de radio en vuelo como subtítulos; además se ajustó su posición y se mejoró la franja de fondo para una mejor visualización, sin chocar con la interfaz.
 - Ejecutable (ELF) modificado para insertar el texto.
 
-**Disco interno y USB:** funciona con Neutrino de la rama **master** (v1.9.0-beta3-19-g603b9ba o posterior), que permite arrancar tanto por disco interno como por USB. Las versiones estables de Neutrino desde la 1.8 funcionan solo por USB ([referencia](https://github.com/ps2max32/neutrino/issues/142#issuecomment-7600422100)).
+**Disco interno y USB:** por disco interno funciona con Neutrino de la rama **master** (v1.9.0-beta3-19-g603b9ba o posterior); por USB también funciona con las versiones estables desde la 1.8 ([referencia](https://github.com/ps2max32/neutrino/issues/142#issuecomment-7600422100)).
 
 ## Arte
 
