@@ -12,7 +12,8 @@ Traducción de **Surematu88**, con apoyo de IA (Claude).
 
 ## Novedades de la v3
 
-- Descripciones de las naves en la pantalla SELECT FIGHTER (Batalla libre) traducidas al español y ajustadas para que no se corten en pantalla. Las naves se desbloquean a medida que avanzas en el juego.
+- Descripciones de las naves en la pantalla SELECT FIGHTER (Batalla libre) traducidas al español y ajustadas para que no se corten en pantalla. El título de esa pantalla ahora dice ELIGE TU CAZA. Las naves se desbloquean a medida que avanzas en el juego.
+- Corregidas la p y la q de la letra del texto, que se veían con la cola cortada (por ejemplo, en la pantalla de la memory card).
 - Se mejoró la compresión de las pantallas de carga, porque en consola real había cierta lentitud en las transiciones.
 
 ## Novedades de la v2
@@ -70,7 +71,7 @@ Descarga `Macross_PS2_Espanol_v3.xdelta` desde la sección **Releases** de este 
 xdelta3 -d -s "Chou Jikuu Yousai Macross (Japan).iso" Macross_PS2_Espanol_v3.xdelta "Macross (Espanol).iso"
 ```
 
-La ISO resultante pesa 1.260.845.056 bytes y su MD5 es `db0db31a67dda53a483957b63119a5b0`.
+La ISO resultante pesa 1.260.845.056 bytes y su MD5 es `c0a84a023ab3e9303cf55a5ecd6d6bf4`.
 
 ## Trabajo realizado
 
