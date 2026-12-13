@@ -22,7 +22,7 @@ Estamos creando desde cero un modo cooperativo con pantalla dividida, algo que e
 |---|---|
 | ![Despegue con pantalla dividida](capturas/cooperativo/es_3_despegue.png) | ![Combate con pantalla dividida](capturas/cooperativo/es_4_combate.png) |
 
-Aún en pruebas: estamos probando la radio, mensajes interactivos y la música del modo cooperativo. ¡Pronto más novedades!
+**¿En qué estamos?** Seguimos con pruebas de jugabilidad y ajustes para el segundo jugador: su HUD, su lógica dentro del juego y cómo responde cada mitad de la pantalla. También estamos trabajando la radio, las interacciones entre jugadores y el audio, cuidando que la PS2 tenga recursos suficientes para todo. Cada avance se prueba en una PS2 real. ¡Pronto más novedades!
 
 ## Novedades de la v3
 
