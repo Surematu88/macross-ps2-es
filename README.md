@@ -122,7 +122,7 @@ Todas las imágenes están en la carpeta [arte](arte/). Las 21 pantallas de carg
 - Traducción y pruebas: **@Surematu88**
 - Juego original: © 1982, 1984, 1987 BIG WEST · © BANDAI 2003 · © SEGA / SEGA-AM2 2003
 
-Este es un proyecto de fans sin fines de lucro. No se distribuye ninguna ISO ni archivo del juego: solo el parche.
+Este es un proyecto de fans gratuito. No se distribuye ninguna ISO ni archivo del juego: solo el parche.
 
 ## Apoya el proyecto
 
