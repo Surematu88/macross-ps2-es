@@ -10,6 +10,20 @@ Traducción de **Surematu88**, con apoyo de IA (Claude).
 
 **Sobre este proyecto:** Hice esta traducción porque me encanta la saga Macross, y este juego salió únicamente en Japón. Desde Chile me tomé el tiempo de traducirlo para que la comunidad hispanohablante también pueda disfrutarlo. ¡Espero que les guste!
 
+## 🚀 Próxima gran actualización: modo cooperativo para 2 jugadores
+
+Estamos construyendo desde cero un modo cooperativo con pantalla dividida, algo que el juego original nunca tuvo. Lo armamos a partir de restos sin terminar que encontramos en los archivos del juego.
+
+- **Pantalla dividida:** cada jugador con su cámara y su propio HUD.
+- **Cada uno con su caza y su control**, con sus colores desde el despegue.
+- **Enemigos más agresivos:** atacan a ambos jugadores.
+
+| ![Menú del modo cooperativo](capturas/cooperativo/es_1_menu.png) | ![Elige tu caza J2](capturas/cooperativo/es_2_elige_tu_caza.png) |
+|---|---|
+| ![Despegue con pantalla dividida](capturas/cooperativo/es_3_despegue.png) | ![Combate con pantalla dividida](capturas/cooperativo/es_4_combate.png) |
+
+Aún en pruebas: estamos probando la radio, mensajes interactivos y la música del modo cooperativo. ¡Pronto más novedades!
+
 ## Novedades de la v3
 
 - Descripciones de las naves en la pantalla SELECT FIGHTER (Batalla libre) traducidas al español y ajustadas para que no se corten en pantalla. El título de esa pantalla ahora dice ELIGE TU CAZA. Las naves se desbloquean a medida que avanzas en el juego.
