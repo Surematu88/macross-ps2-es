@@ -12,7 +12,7 @@ Traducción de **Surematu88**, con apoyo de IA (Claude).
 
 ## 🚀 Próxima gran actualización: modo cooperativo para 2 jugadores
 
-Estamos construyendo desde cero un modo cooperativo con pantalla dividida, algo que el juego original nunca tuvo. Lo armamos a partir de restos sin terminar que encontramos en los archivos del juego.
+Estamos construyendo desde cero un modo cooperativo con pantalla dividida, algo que el juego original nunca tuvo. En los archivos del juego solo encontramos textos que mencionan a los jugadores 3 y 4 y un modo de pantalla que nunca se usó; no había nada de un modo cooperativo.
 
 - **Pantalla dividida:** cada jugador con su cámara y su propio HUD.
 - **Cada uno con su caza y su control**, con sus colores desde el despegue.
